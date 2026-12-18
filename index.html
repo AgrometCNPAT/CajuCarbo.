@@ -1,0 +1,206 @@
+<!-- HTML principal para toda a navegação do site -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#004993" />
+  <title>CajuCarbo — Caju, ambiente e carbono | Projeto de pesquisa Embrapa</title>
+  <meta name="description" content="Projeto CajuCarbo: quantificação das interações entre o cultivo de caju, as condições ambientais e o carbono, contribuindo para o Inventário Nacional de Emissões." />
+  <link rel="icon" href="assets/logos/CajuCarbo_Logo-removebg-preview.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <a class="sr-only" href="#projeto" style="position:absolute;left:-9999px">Pular para o conteúdo</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="CajuCarbo — página inicial">
+        <img class="brand__logo" src="assets/logos/CajuCarbo_Logo-removebg-preview.png" alt="CajuCarbo" />
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="index.html#hero" class="active">Início</a>
+        <a href="projeto.html">Projeto</a>
+        <a href="metodologia.html">Metodologia</a>
+        <a href="resultados.html">Resultados</a>
+        <a href="publicacoes.html">Publicações</a>
+        <a href="equipe.html">Equipe</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__media" data-parallax>
+        <img src="assets/images/cajucarbo/instrumento-kipp-zonen-campo.jpeg" alt="Instrumentação de monitoramento em campo experimental de cajueiros" />
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="hero__inner">
+        <div class="container hero__content">
+          <span class="kicker" data-enter>EMBRAPA • PESQUISA • AGRICULTURA • SUSTENTABILIDADE</span>
+          <h1 data-enter>Projeto <em>CajuCarbo</em></h1>
+          <p class="hero__sub" data-enter>Quantificação das emissões de gases do efeito estufa em sistemas de produção de caju: contribuição para o inventário brasileiro de emissões em benefício da sociedade</p>
+          <div class="hero__actions" data-enter>
+            <a class="btn btn--primary" href="projeto.html">
+              Conheça o projeto
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <!--aqui-->
+            <a class="btn btn--outline" href="https://agrometcnpat.github.io/Dashboard./">Acessar dashboard</a>
+            <a class="btn btn--outline" href="metodologia.html">Explorar metodologia</a>
+          </div>
+        </div>
+      </div>
+      <button class="scroll-hint" data-scroll-hint="#projeto" aria-label="Rolar para a próxima seção">
+        SCROLL
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </button>
+    </section>
+
+    <!-- ============ SOBRE O PROJETO ============ -->
+    <section class="section" id="projeto">
+      <div class="container">
+        <div class="split">
+          <div class="split__media" data-reveal="left">
+            <img src="assets/images/cajucarbo/sensor-em-campo-cajueiro.jpeg" alt="Sensor de monitoramento instalado em área experimental de cajueiros" loading="lazy" />
+          </div>
+          <div class="split__body" data-reveal="right">
+            <span class="eyebrow">Sobre o CajuCarbo</span>
+            <h2>Ciência a serviço de uma cajucultura sustentável</h2>
+            <p>O projeto CajuCarbo tem como objetivo quantificar as emissões de gases de efeito estufa em sistemas de produção de caju, gerando conhecimento científico para subsidiar o aprimoramento do Inventário Nacional de Emissões e o desenvolvimento de estratégias de mitigação, contribuindo para a sustentabilidade da cajucultura e para o enfrentamento das mudanças climáticas.</p>
+            <p>Para isso, integra medições de campo, análises laboratoriais e sensoriamento remoto para investigar as interações entre o cultivo, a atmosfera, o solo, a água e os fluxos de carbono e energia, ampliando a compreensão do funcionamento desses sistemas e de sua contribuição para o balanço de gases de efeito estufa.</p>
+            <div class="chips">
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M12 8c0-3 2-5 5-5M12 12c0-3-2-5-5-5"/></svg>Cultivo</span>
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a4 4 0 0 1 4-4h8a4 4 0 0 1 0 8H8a4 4 0 0 1-4-4Z"/><path d="M12 11V5"/></svg>Atmosfera</span>
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 18l2-6h10l2 6"/></svg>Solo</span>
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11Z"/></svg>Água</span>
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>Carbono</span>
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>Condições ambientais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OBJETIVO GERAL ============ -->
+    <section class="section objetivo" id="objetivo">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Objetivo Geral</span>
+        </div>
+        <p class="objetivo__quote" data-reveal>
+          Determinar as emissões de gases do efeito estufa (GEE) em sistemas de produção de caju, destacando sua contribuição para o <strong>Inventário Nacional de Emissões</strong>, visando o auxílio à formulação de políticas ambientais e à proposição de estratégias de mitigação de emissões em sistemas de produção de caju em benefício da sociedade.
+        </p>
+
+        <div class="flow" data-reveal-group>
+          <div class="flow__node" data-reveal>
+            <div class="flow__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div>
+            <span>Objetivo</span>
+          </div>
+          <div class="flow__node" data-reveal>
+            <div class="flow__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3-4 3 2 4-6"/></svg></div>
+            <span>Medir</span>
+          </div>
+          <div class="flow__node" data-reveal>
+            <div class="flow__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+            <span>Analisar</span>
+          </div>
+          <div class="flow__node" data-reveal>
+            <div class="flow__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1h6c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"/></svg></div>
+            <span>Compreender</span>
+          </div>
+          <div class="flow__node" data-reveal>
+            <div class="flow__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>
+            <span>Apoiar decisões</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ METODOLOGIA (prévia) ============ -->
+    <section class="section section--tint methodology-preview" id="metodologia-preview">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">Metodologia</span>
+          <h2>Um fluxo científico do campo ao modelo</h2>
+          <p class="lead">Da coleta de dados em campo às análises laboratoriais, ao sensoriamento remoto e à modelagem, cada etapa é integrada para compreender as trocas de gases de efeito estufa, carbono, água e energia nos sistemas de produção de caju.</p>
+        </div>
+        <div class="method-mini" data-reveal-group>
+          <a class="method-mini__item" href="metodologia.html#campo" data-reveal><span>01</span>Instalação em campo</a>
+          <a class="method-mini__item" href="metodologia.html#coleta" data-reveal><span>02</span>Coleta de dados</a>
+          <a class="method-mini__item" href="metodologia.html#lab" data-reveal><span>03</span>Análise laboratorial</a>
+          <a class="method-mini__item" href="metodologia.html#sensoriamento" data-reveal><span>04</span>Sensoriamento remoto</a>
+          <a class="method-mini__item" href="metodologia.html#modelagem" data-reveal><span>05</span>Modelagem</a>
+          <a class="method-mini__item" href="metodologia.html#resultados-metodo" data-reveal><span>06</span>Análise dos resultados</a>
+        </div>
+        <div style="text-align:center;margin-top:40px" data-reveal>
+          <a class="btn btn--ghost" href="metodologia.html">Ver metodologia completa
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SITUAÇÃO ATUAL ============ -->
+    <section class="section" id="situacao">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Situação atual</span>
+          <h2>Projeto em desenvolvimento</h2>
+        </div>
+        <div class="status-card" data-reveal="scale">
+          <div class="status-card__body">
+            <span class="badge badge--dev"><span class="dot"></span>Projeto em desenvolvimento</span>
+            <h3>O projeto encontra-se em fase inicial de execução.</h3>
+            <p>Os resultados do projeto serão divulgados em publicações técnico-científicas, em eventos e dias de campo à medida em que forem concluídos.</p>
+          </div>
+          <div class="placeholders" aria-label="Espaços reservados para fotografias de campo">
+            <div class="ph ph--image">
+              <img src="assets/images/cajucarbo/Caju_Tijuca_03.JPG" alt="Pomar de cajueiros com torre de monitoramento ao centro" loading="lazy" decoding="async" />
+            </div>
+            <div class="ph ph--image ph--portrait">
+              <img src="assets/images/cajucarbo/Caju_Tijuca_08.JPG" alt="Linhas de cajueiros em área experimental sob céu nublado" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESULTADOS / PUBLICAÇÕES (teaser) ============ -->
+    <section class="section section--azul-tint" id="acompanhar">
+      <div class="container">
+        <div class="teaser-grid">
+          <a class="teaser" href="resultados.html" data-reveal="left">
+            <span class="badge badge--wait"><span class="dot"></span>Aguardando dados</span>
+            <h3>Dados e Resultados</h3>
+            <p>Acompanhe o andamento da coleta e das análises. Os resultados científicos serão publicados à medida que forem realizados.</p>
+            <span class="teaser__link">Acessar painel de andamento →</span>
+          </a>
+          <a class="teaser" href="publicacoes.html" data-reveal="right">
+            <span class="badge badge--dev"><span class="dot"></span>Em desenvolvimento</span>
+            <h3>Publicações</h3>
+            <p>Artigos, trabalhos e documentos relacionados ao projeto serão reunidos aqui conforme forem publicados.</p>
+            <span class="teaser__link">Ver publicações →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" data-footer id="contato"></footer>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

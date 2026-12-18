@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#004993" />
+  <title>Equipe — CajuCarbo</title>
+  <meta name="description" content="Conheça a equipe do projeto CajuCarbo: pesquisadores, analistas, colaboradores e estudantes envolvidos na pesquisa." />
+  <link rel="icon" href="assets/logos/CajuCarbo_Logo-removebg-preview.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/pages.css?v=3" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="CajuCarbo — página inicial">
+        <img class="brand__logo" src="assets/logos/CajuCarbo_Logo-removebg-preview.png" alt="CajuCarbo" />
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="projeto.html">Projeto</a>
+        <a href="metodologia.html">Metodologia</a>
+        <a href="resultados.html">Resultados</a>
+        <a href="publicacoes.html">Publicações</a>
+        <a href="equipe.html" class="active">Equipe</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Início</a> / Equipe</p>
+        <span class="eyebrow">Equipe</span>
+        <h1>Conheça a equipe</h1>
+        <p>O CajuCarbo reúne pesquisadores, analistas, colaboradores e estudantes que trabalham de forma integrada para compreender as interações entre o caju, o ambiente e o carbono.</p>
+      </div>
+    </section>
+
+    <section class="section" id="membros">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Composição</span>
+          <h2>Quem realiza o projeto</h2>
+          <p class="lead">Conheça as pessoas que atuam de forma integrada no desenvolvimento do CajuCarbo.</p>
+          <div class="team-filters" data-team-filters>
+            <label class="team-search">
+              <span class="visually-hidden">Pesquisar integrante da equipe</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <input id="team-search" type="search" placeholder="Pesquisar integrante da equipe..." autocomplete="off" />
+              <button type="button" class="team-search__clear" data-team-clear aria-label="Limpar pesquisa" title="Limpar pesquisa" hidden>Limpar</button>
+            </label>
+            <label class="team-category">
+              <span class="visually-hidden">Filtrar por categoria</span>
+              <select id="team-category" aria-label="Filtrar integrantes por categoria">
+                <option value="todos">Todas as pessoas</option>
+                <option value="coordenacao">Coordenação</option>
+                <option value="pesquisadores">Pesquisadores</option>
+                <option value="analistas">Analistas</option>
+                <option value="colaboradores">Colaboradores</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="team-grid" data-reveal-group>
+          <article class="member" data-reveal data-category="coordenacao" data-photo="Captura de tela 2026-09-04 130416.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130416.png" alt="Foto de Magna Soelma Beserra de Moura" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Coordenadora</span>
+              <h3>Magna Soelma Beserra de Moura</h3>
+              <p>Embrapa Agroindústria Tropical</p>
+              <div class="member__links"><a href="https://orcid.org/0000-0002-2844-1399" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/7257985879431382" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="analistas" data-photo="Captura de tela 2026-09-04 130433.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130433.png" alt="Foto de Amanda Nayara de Melo Costa" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Analista</span>
+              <h3>Amanda Nayara de Melo Costa</h3>
+              <p>Embrapa Agroindústria Tropical</p>
+              <div class="member__links"><a href="https://orcid.org/0009-0008-8497-7420" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/4800218215242713" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="pesquisadores" data-photo="Captura de tela 2026-09-04 130446.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130446.png" alt="Foto de Ana Paula Guimarães Santos" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Pesquisadora</span>
+              <h3>Ana Paula Guimarães Santos</h3>
+              <p>Embrapa Semiárido</p>
+              <div class="member__links"><a href="https://orcid.org/0000-0003-4287-3590" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/8749340840097845" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="pesquisadores" data-photo="Captura de tela 2026-09-04 130514.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130514.png" alt="Foto de Cloves Vilas Boas dos Santos" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Pesquisador</span>
+              <h3>Cloves Vilas Boas dos Santos</h3>
+              <p>Embrapa Semiárido</p>
+              <div class="member__links"><a href="https://orcid.org/0000-0002-2870-8030" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/2054026614947291" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="pesquisadores" data-photo="Captura de tela 2026-09-04 130525.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130525.png" alt="Foto de Diana Signor Deon" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Pesquisadora</span>
+              <h3>Diana Signor Deon</h3>
+              <p>Embrapa Semiárido</p>
+              <div class="member__links"><a href="https://orcid.org/0000-0003-1627-3890" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/5567311577230727" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="pesquisadores" data-photo="Captura de tela 2026-09-04 130543.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130543.png" alt="Foto de Fabio Rodrigues de Miranda" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Pesquisador</span>
+              <h3>Fabio Rodrigues de Miranda</h3>
+              <p>Embrapa Agroindústria Tropical</p>
+              <div class="member__links"><a href="https://orcid.org/0000-0002-0347-9032" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/4627946679292959" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="colaboradores" data-photo="Captura de tela 2026-09-04 130553.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130553.png" alt="Foto de Joabe Santos de Almeida" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Colaborador</span>
+              <h3>Joabe Santos de Almeida</h3>
+              <p>Embrapa Semiárido</p>
+              <div class="member__links"><span class="member__link--empty">ORCID não informado</span><a href="http://lattes.cnpq.br/1196454988987915" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="pesquisadores" data-photo="Captura de tela 2026-09-04 130610.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130610.png" alt="Foto de José Espínola Sobrinho" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Pesquisador</span>
+              <h3>José Espínola Sobrinho</h3>
+              <p>Universidade Federal Rural do Semi-Árido (UFERSA)</p>
+              <div class="member__links"><a href="http://lattes.cnpq.br/9926820581274995" target="_blank" rel="noopener noreferrer">ORCID</a><span class="member__link--empty">Lattes não informado</span></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="pesquisadores" data-photo="Captura de tela 2026-09-04 130627.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130627.png" alt="Foto de Marlos Alves Bezerra" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Pesquisador</span>
+              <h3>Marlos Alves Bezerra</h3>
+              <p>Embrapa Agroindústria Tropical</p>
+              <div class="member__links"><a href="https://orcid.org/0000-0002-8622-0770" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/4787543991573578" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="pesquisadores" data-photo="Captura de tela 2026-09-04 130642.png">
+            <div class="member__photo"><img src="assets/images/Captura de tela 2026-09-04 130642.png" alt="Foto de Rodolfo Luiz Bezerra Nóbrega" loading="lazy" /></div>
+            <div class="member__body">
+              <span class="member__role">Pesquisador</span>
+              <h3>Rodolfo Luiz Bezerra Nóbrega</h3>
+              <p>University of Bristol / Universidade Federal de Campina Grande (UFCG)</p>
+              <div class="member__links"><a href="https://orcid.org/0000-0002-9858-8222" target="_blank" rel="noopener noreferrer">ORCID</a><a href="http://lattes.cnpq.br/9255248634395364" target="_blank" rel="noopener noreferrer">Lattes</a></div>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="colaboradores">
+            <div class="member__photo" role="img" aria-label="Fotografia ainda não fornecida">Fotografia ainda não fornecida</div>
+            <div class="member__body">
+              <h3>Augusto</h3>
+              <p>Informações institucionais e fotografia ainda não fornecidas.</p>
+            </div>
+          </article>
+          <article class="member" data-reveal data-category="colaboradores">
+            <div class="member__photo" role="img" aria-label="Fotografia ainda não fornecida">Fotografia ainda não fornecida</div>
+            <div class="member__body">
+              <h3>PIBIC de Fábio</h3>
+              <p>Informações institucionais e fotografia ainda não fornecidas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-footer id="contato"></footer>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
